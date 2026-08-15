@@ -1,0 +1,8 @@
+{
+  "category": "ml",
+  "name": "student-performance-risk-prediction",
+  "title": "Student Performance Risk Prediction",
+  "description": "Predicts academic risk levels from attendance, study time, and assessment features.",
+  "stack": "Python, scikit-learn, pandas, Gradio",
+  "kind": "python"
+}
